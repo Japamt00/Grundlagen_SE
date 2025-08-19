@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Basics", "Basics\Basics.csproj", "{44912CA2-9B97-4858-B727-7622C61E23B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kreise", "Kreise\Kreise.csproj", "{CA25A745-1280-407A-A78C-79299B92AB7E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EnumStructs", "EnumStructs\EnumStructs.csproj", "{B77CD4AF-E219-485A-B570-B1497DE423F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bauelemente", "Bauelemente\Bauelemente.csproj", "{1852015B-C5E3-4743-A2F8-0EE3A9BF5924}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InterfaceFlyable", "InterfaceFlyable\InterfaceFlyable.csproj", "{B62F62FE-FAC6-4E20-B7A4-7EADA4293F3D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DynamischeListen", "DynamischeListen\DynamischeListen.csproj", "{E71DC022-DB21-4D74-A0B7-4692E1E72177}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{44912CA2-9B97-4858-B727-7622C61E23B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44912CA2-9B97-4858-B727-7622C61E23B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44912CA2-9B97-4858-B727-7622C61E23B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44912CA2-9B97-4858-B727-7622C61E23B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA25A745-1280-407A-A78C-79299B92AB7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA25A745-1280-407A-A78C-79299B92AB7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA25A745-1280-407A-A78C-79299B92AB7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA25A745-1280-407A-A78C-79299B92AB7E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B77CD4AF-E219-485A-B570-B1497DE423F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B77CD4AF-E219-485A-B570-B1497DE423F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B77CD4AF-E219-485A-B570-B1497DE423F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B77CD4AF-E219-485A-B570-B1497DE423F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1852015B-C5E3-4743-A2F8-0EE3A9BF5924}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1852015B-C5E3-4743-A2F8-0EE3A9BF5924}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1852015B-C5E3-4743-A2F8-0EE3A9BF5924}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1852015B-C5E3-4743-A2F8-0EE3A9BF5924}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B62F62FE-FAC6-4E20-B7A4-7EADA4293F3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B62F62FE-FAC6-4E20-B7A4-7EADA4293F3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B62F62FE-FAC6-4E20-B7A4-7EADA4293F3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B62F62FE-FAC6-4E20-B7A4-7EADA4293F3D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E71DC022-DB21-4D74-A0B7-4692E1E72177}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E71DC022-DB21-4D74-A0B7-4692E1E72177}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E71DC022-DB21-4D74-A0B7-4692E1E72177}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E71DC022-DB21-4D74-A0B7-4692E1E72177}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AF70925E-C75F-4459-93E8-36F23BFFC246}
+	EndGlobalSection
+EndGlobal
