@@ -75,6 +75,11 @@ namespace Kreise
             }
         }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        /// <param name="x"></param>
+        /// <param name="y"></param>
         public void VerschiebeAnPosition(double x, double y)
         {
             _x = x;
@@ -114,10 +119,10 @@ namespace Kreise
                 return _radius;
             }
 
-            //set
-            //{
-            //     _radius = value;         
-            //}
+            set
+            {
+                _radius = value;
+            }
         }
 
 

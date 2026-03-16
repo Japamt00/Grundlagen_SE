@@ -24,6 +24,7 @@ namespace Bauelemente
             }
         }
 
+
         public override string GetElementSpecificValues()
         {
             string ret = "L=";

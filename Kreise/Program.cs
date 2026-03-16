@@ -48,7 +48,7 @@
             // Property verwenden
             Kreis kreis = new Kreis(5.0);
             double radius = kreis.Radius; // Wert lesen
-            //kreis.Radius += 30.0; // Wert schreiben
+            kreis.Radius += 30.0; // Wert schreiben
 
             Kreis[] kreisArray = new Kreis[5];
 
